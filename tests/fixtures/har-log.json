@@ -1,0 +1,33 @@
+{
+  "log": {
+    "version": "1.2",
+    "entries": [
+      {
+        "request": {
+          "method": "GET",
+          "url": "https://api.example.com/users?page=1",
+          "headers": [
+            { "name": "Accept", "value": "application/json" }
+          ],
+          "queryString": [
+            { "name": "page", "value": "1" }
+          ]
+        }
+      },
+      {
+        "request": {
+          "method": "POST",
+          "url": "https://api.example.com/users",
+          "headers": [
+            { "name": "Content-Type", "value": "application/json" }
+          ],
+          "queryString": [],
+          "postData": {
+            "mimeType": "application/json",
+            "text": "{\"name\": \"Jane\"}"
+          }
+        }
+      }
+    ]
+  }
+}
