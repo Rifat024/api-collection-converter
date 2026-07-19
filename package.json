@@ -1,6 +1,6 @@
 {
   "name": "api-collection-converter",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Convert API collections between formats (Postman, Swagger, OpenAPI, Insomnia, HAR, cURL, RAML, GraphQL, WSDL, AWS Gateway) via ATA hub format",
   "type": "module",
   "main": "./dist/index.cjs",
